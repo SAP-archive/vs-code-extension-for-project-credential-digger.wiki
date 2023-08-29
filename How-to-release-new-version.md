@@ -19,7 +19,10 @@ npm run generate:release
 npm run package
 ```
 6. Upload the package to Artifactory following this pattern `<VERSION>/vs-code-extension-for-project-credential-digger-<VERSION>.vsix`
-7. Upload the extension to the [marketplace](https://marketplace.visualstudio.com/manage)
+7. Push the extension to the [marketplace](https://marketplace.visualstudio.com/manage) either via UI or by running
+```sh
+npm run publish
+```
 8. Push to GitHub
 ```sh
 git push --follow-tags origin release/v<VERSION>
