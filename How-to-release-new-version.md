@@ -13,7 +13,10 @@ npm ci
 ```sh
 npm run generate:release
 ```
-4. Fix any typos in the `CHANGELOG.md` file
+4. Fix any typos in the `CHANGELOG.md` file, then update the tag with latest changes
+```sh
+git tag -fa v<VERSION>
+```
 5. Package the extension
 ```sh
 npm run package
